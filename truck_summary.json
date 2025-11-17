@@ -1,0 +1,173 @@
+[
+  {
+    "vehicle_id": "TRUCK-001",
+    "total_trips": 5,
+    "total_tons": 72.95976,
+    "avg_tons_per_trip": 14.591952,
+    "max_tons": 24.03668,
+    "avg_load_factor": 0.4559985,
+    "maintenance_progress": 0.7295976000000001
+  },
+  {
+    "vehicle_id": "TRUCK-002",
+    "total_trips": 4,
+    "total_tons": 88.69612000000001,
+    "avg_tons_per_trip": 22.17403,
+    "max_tons": 44.12044000000001,
+    "avg_load_factor": 0.6929384375000001,
+    "maintenance_progress": 0.8869612000000001
+  },
+  {
+    "vehicle_id": "TRUCK-003",
+    "total_trips": 7,
+    "total_tons": 139.74084,
+    "avg_tons_per_trip": 19.96297714285714,
+    "max_tons": 39.7032,
+    "avg_load_factor": 0.6238430357142857,
+    "maintenance_progress": 1.3974084
+  },
+  {
+    "vehicle_id": "TRUCK-004",
+    "total_trips": 1,
+    "total_tons": 18.5472,
+    "avg_tons_per_trip": 18.5472,
+    "max_tons": 18.5472,
+    "avg_load_factor": 0.5796,
+    "maintenance_progress": 0.185472
+  },
+  {
+    "vehicle_id": "TRUCK-005",
+    "total_trips": 6,
+    "total_tons": 49.90868,
+    "avg_tons_per_trip": 8.318113333333335,
+    "max_tons": 14.19048,
+    "avg_load_factor": 0.2599410416666667,
+    "maintenance_progress": 0.4990868
+  },
+  {
+    "vehicle_id": "TRUCK-006",
+    "total_trips": 2,
+    "total_tons": 35.51596000000001,
+    "avg_tons_per_trip": 17.757980000000003,
+    "max_tons": 21.242200000000004,
+    "avg_load_factor": 0.5549368750000001,
+    "maintenance_progress": 0.3551596000000001
+  },
+  {
+    "vehicle_id": "TRUCK-007",
+    "total_trips": 3,
+    "total_tons": 39.1244,
+    "avg_tons_per_trip": 13.041466666666665,
+    "max_tons": 19.63828,
+    "avg_load_factor": 0.4075458333333333,
+    "maintenance_progress": 0.3912439999999999
+  },
+  {
+    "vehicle_id": "TRUCK-009",
+    "total_trips": 1,
+    "total_tons": 27.56276,
+    "avg_tons_per_trip": 27.56276,
+    "max_tons": 27.56276,
+    "avg_load_factor": 0.8613362499999999,
+    "maintenance_progress": 0.2756276
+  },
+  {
+    "vehicle_id": "TRUCK-010",
+    "total_trips": 4,
+    "total_tons": 58.21415999999999,
+    "avg_tons_per_trip": 14.553539999999998,
+    "max_tons": 19.54412,
+    "avg_load_factor": 0.4547981249999999,
+    "maintenance_progress": 0.5821415999999999
+  },
+  {
+    "vehicle_id": "TRUCK-011",
+    "total_trips": 4,
+    "total_tons": 51.49536,
+    "avg_tons_per_trip": 12.87384,
+    "max_tons": 13.008639999999998,
+    "avg_load_factor": 0.4023075,
+    "maintenance_progress": 0.5149536
+  },
+  {
+    "vehicle_id": "TRUCK-012",
+    "total_trips": 2,
+    "total_tons": 11.43732,
+    "avg_tons_per_trip": 5.718660000000001,
+    "max_tons": 10.99012,
+    "avg_load_factor": 0.178708125,
+    "maintenance_progress": 0.1143732
+  },
+  {
+    "vehicle_id": "TRUCK-013",
+    "total_trips": 1,
+    "total_tons": 31.40552,
+    "avg_tons_per_trip": 31.40552,
+    "max_tons": 31.40552,
+    "avg_load_factor": 0.9814225,
+    "maintenance_progress": 0.3140552
+  },
+  {
+    "vehicle_id": "TRUCK-014",
+    "total_trips": 1,
+    "total_tons": 0.23152,
+    "avg_tons_per_trip": 0.23152,
+    "max_tons": 0.23152,
+    "avg_load_factor": 0.007235,
+    "maintenance_progress": 0.0023152
+  },
+  {
+    "vehicle_id": "TRUCK-015",
+    "total_trips": 3,
+    "total_tons": 35.699644444444445,
+    "avg_tons_per_trip": 11.89988148148148,
+    "max_tons": 14.2292,
+    "avg_load_factor": 0.3718712962962963,
+    "maintenance_progress": 0.3569964444444444
+  },
+  {
+    "vehicle_id": "TRUCK-016",
+    "total_trips": 1,
+    "total_tons": 0.23212,
+    "avg_tons_per_trip": 0.23212,
+    "max_tons": 0.23212,
+    "avg_load_factor": 0.00725375,
+    "maintenance_progress": 0.0023212
+  },
+  {
+    "vehicle_id": "TRUCK-017",
+    "total_trips": 2,
+    "total_tons": 31.14924,
+    "avg_tons_per_trip": 15.57462,
+    "max_tons": 15.65536,
+    "avg_load_factor": 0.486706875,
+    "maintenance_progress": 0.3114924
+  },
+  {
+    "vehicle_id": "TRUCK-018",
+    "total_trips": 5,
+    "total_tons": 80.3822,
+    "avg_tons_per_trip": 16.076439999999998,
+    "max_tons": 18.11644,
+    "avg_load_factor": 0.5023887499999999,
+    "maintenance_progress": 0.8038219999999999
+  },
+  {
+    "vehicle_id": "TRUCK-019",
+    "total_trips": 5,
+    "total_tons": 99.84102193548388,
+    "avg_tons_per_trip": 19.96820438709677,
+    "max_tons": 24.89188,
+    "avg_load_factor": 0.6240063870967741,
+    "maintenance_progress": 0.9984102193548386
+  },
+  {
+    "vehicle_id": "TRUCK-020",
+    "total_trips": 3,
+    "total_tons": 53.79956,
+    "avg_tons_per_trip": 17.933186666666668,
+    "max_tons": 23.21844,
+    "avg_load_factor": 0.5604120833333334,
+    "maintenance_progress": 0.5379956
+  }
+]

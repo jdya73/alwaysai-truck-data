@@ -1,0 +1,362 @@
+[
+  {
+    "timestamp": "2025-11-10 09:20:38-08:00",
+    "vehicle_id": "TRUCK-001",
+    "material_level": 0.5,
+    "avg_weight": 16.14284
+  },
+  {
+    "timestamp": "2025-11-10 09:28:03-08:00",
+    "vehicle_id": "TRUCK-001",
+    "material_level": 0.25,
+    "avg_weight": 8.28796
+  },
+  {
+    "timestamp": "2025-11-10 09:41:12-08:00",
+    "vehicle_id": "TRUCK-001",
+    "material_level": 0.5,
+    "avg_weight": 16.482039999999998
+  },
+  {
+    "timestamp": "2025-11-10 10:12:48-08:00",
+    "vehicle_id": "TRUCK-001",
+    "material_level": 0.75,
+    "avg_weight": 24.03668
+  },
+  {
+    "timestamp": "2025-11-10 12:43:45-08:00",
+    "vehicle_id": "TRUCK-001",
+    "material_level": 0.25,
+    "avg_weight": 8.010240000000001
+  },
+  {
+    "timestamp": "2025-11-10 12:04:41-08:00",
+    "vehicle_id": "TRUCK-002",
+    "material_level": 0.0,
+    "avg_weight": 0.35284
+  },
+  {
+    "timestamp": "2025-11-10 12:43:26-08:00",
+    "vehicle_id": "TRUCK-002",
+    "material_level": 1.0,
+    "avg_weight": 44.12044000000001
+  },
+  {
+    "timestamp": "2025-11-10 13:26:07-08:00",
+    "vehicle_id": "TRUCK-002",
+    "material_level": 0.5,
+    "avg_weight": 22.253239999999995
+  },
+  {
+    "timestamp": "2025-11-10 13:46:13-08:00",
+    "vehicle_id": "TRUCK-002",
+    "material_level": 0.5,
+    "avg_weight": 21.9696
+  },
+  {
+    "timestamp": "2025-11-10 08:52:55-08:00",
+    "vehicle_id": "TRUCK-003",
+    "material_level": 0.5,
+    "avg_weight": 19.79552
+  },
+  {
+    "timestamp": "2025-11-10 09:10:38-08:00",
+    "vehicle_id": "TRUCK-003",
+    "material_level": 1.0,
+    "avg_weight": 39.66564
+  },
+  {
+    "timestamp": "2025-11-10 09:35:43-08:00",
+    "vehicle_id": "TRUCK-003",
+    "material_level": 0.5,
+    "avg_weight": 19.9474
+  },
+  {
+    "timestamp": "2025-11-10 10:15:38-08:00",
+    "vehicle_id": "TRUCK-003",
+    "material_level": 0.0,
+    "avg_weight": 0.2724
+  },
+  {
+    "timestamp": "2025-11-10 11:39:56-08:00",
+    "vehicle_id": "TRUCK-003",
+    "material_level": 1.0,
+    "avg_weight": 39.7032
+  },
+  {
+    "timestamp": "2025-11-10 11:46:19-08:00",
+    "vehicle_id": "TRUCK-003",
+    "material_level": 0.5,
+    "avg_weight": 20.09396
+  },
+  {
+    "timestamp": "2025-11-10 12:11:01-08:00",
+    "vehicle_id": "TRUCK-003",
+    "material_level": 0.0,
+    "avg_weight": 0.26272
+  },
+  {
+    "timestamp": "2025-11-10 10:47:27-08:00",
+    "vehicle_id": "TRUCK-004",
+    "material_level": 0.5,
+    "avg_weight": 18.5472
+  },
+  {
+    "timestamp": "2025-11-10 08:28:35-08:00",
+    "vehicle_id": "TRUCK-005",
+    "material_level": 0.0,
+    "avg_weight": 0.23488
+  },
+  {
+    "timestamp": "2025-11-10 09:56:14-08:00",
+    "vehicle_id": "TRUCK-005",
+    "material_level": 0.5,
+    "avg_weight": 14.15688
+  },
+  {
+    "timestamp": "2025-11-10 10:15:38-08:00",
+    "vehicle_id": "TRUCK-005",
+    "material_level": 0.5,
+    "avg_weight": 14.19048
+  },
+  {
+    "timestamp": "2025-11-10 12:18:27-08:00",
+    "vehicle_id": "TRUCK-005",
+    "material_level": 0.5,
+    "avg_weight": 14.05628
+  },
+  {
+    "timestamp": "2025-11-10 12:36:36-08:00",
+    "vehicle_id": "TRUCK-005",
+    "material_level": 0.25,
+    "avg_weight": 7.02088
+  },
+  {
+    "timestamp": "2025-11-10 13:18:42-08:00",
+    "vehicle_id": "TRUCK-005",
+    "material_level": 0.0,
+    "avg_weight": 0.2492799999999999
+  },
+  {
+    "timestamp": "2025-11-10 10:50:54-08:00",
+    "vehicle_id": "TRUCK-006",
+    "material_level": 0.75,
+    "avg_weight": 21.242200000000004
+  },
+  {
+    "timestamp": "2025-11-10 12:52:16-08:00",
+    "vehicle_id": "TRUCK-006",
+    "material_level": 0.5,
+    "avg_weight": 14.273760000000005
+  },
+  {
+    "timestamp": "2025-11-10 11:31:54-08:00",
+    "vehicle_id": "TRUCK-007",
+    "material_level": 0.5,
+    "avg_weight": 12.9656
+  },
+  {
+    "timestamp": "2025-11-10 11:46:21-08:00",
+    "vehicle_id": "TRUCK-007",
+    "material_level": 0.25,
+    "avg_weight": 6.520519999999999
+  },
+  {
+    "timestamp": "2025-11-10 12:53:36-08:00",
+    "vehicle_id": "TRUCK-007",
+    "material_level": 0.75,
+    "avg_weight": 19.63828
+  },
+  {
+    "timestamp": "2025-11-10 13:38:28-08:00",
+    "vehicle_id": "TRUCK-009",
+    "material_level": 0.75,
+    "avg_weight": 27.56276
+  },
+  {
+    "timestamp": "2025-11-10 08:10:46-08:00",
+    "vehicle_id": "TRUCK-010",
+    "material_level": 0.25,
+    "avg_weight": 9.50568
+  },
+  {
+    "timestamp": "2025-11-10 10:50:28-08:00",
+    "vehicle_id": "TRUCK-010",
+    "material_level": 0.5,
+    "avg_weight": 19.53468
+  },
+  {
+    "timestamp": "2025-11-10 11:36:44-08:00",
+    "vehicle_id": "TRUCK-010",
+    "material_level": 0.25,
+    "avg_weight": 9.62968
+  },
+  {
+    "timestamp": "2025-11-10 13:30:27-08:00",
+    "vehicle_id": "TRUCK-010",
+    "material_level": 0.5,
+    "avg_weight": 19.54412
+  },
+  {
+    "timestamp": "2025-11-10 09:35:52-08:00",
+    "vehicle_id": "TRUCK-011",
+    "material_level": 0.5,
+    "avg_weight": 12.89544
+  },
+  {
+    "timestamp": "2025-11-10 10:32:22-08:00",
+    "vehicle_id": "TRUCK-011",
+    "material_level": 0.5,
+    "avg_weight": 13.008639999999998
+  },
+  {
+    "timestamp": "2025-11-10 10:50:51-08:00",
+    "vehicle_id": "TRUCK-011",
+    "material_level": 0.5,
+    "avg_weight": 12.78204
+  },
+  {
+    "timestamp": "2025-11-10 13:36:23-08:00",
+    "vehicle_id": "TRUCK-011",
+    "material_level": 0.5,
+    "avg_weight": 12.80924
+  },
+  {
+    "timestamp": "2025-11-10 08:10:27-08:00",
+    "vehicle_id": "TRUCK-012",
+    "material_level": 0.0,
+    "avg_weight": 0.4472
+  },
+  {
+    "timestamp": "2025-11-10 09:48:15-08:00",
+    "vehicle_id": "TRUCK-012",
+    "material_level": 0.25,
+    "avg_weight": 10.99012
+  },
+  {
+    "timestamp": "2025-11-10 10:27:38-08:00",
+    "vehicle_id": "TRUCK-013",
+    "material_level": 0.75,
+    "avg_weight": 31.40552
+  },
+  {
+    "timestamp": "2025-11-10 11:08:34-08:00",
+    "vehicle_id": "TRUCK-014",
+    "material_level": 0.0,
+    "avg_weight": 0.23152
+  },
+  {
+    "timestamp": "2025-11-10 08:55:12-08:00",
+    "vehicle_id": "TRUCK-015",
+    "material_level": 0.5,
+    "avg_weight": 12.11047222222222
+  },
+  {
+    "timestamp": "2025-11-10 08:57:25-08:00",
+    "vehicle_id": "TRUCK-015",
+    "material_level": 0.25,
+    "avg_weight": 9.359972222222222
+  },
+  {
+    "timestamp": "2025-11-10 13:18:56-08:00",
+    "vehicle_id": "TRUCK-015",
+    "material_level": 0.5,
+    "avg_weight": 14.2292
+  },
+  {
+    "timestamp": "2025-11-10 08:24:55-08:00",
+    "vehicle_id": "TRUCK-016",
+    "material_level": 0.0,
+    "avg_weight": 0.23212
+  },
+  {
+    "timestamp": "2025-11-10 11:45:20-08:00",
+    "vehicle_id": "TRUCK-017",
+    "material_level": 0.5,
+    "avg_weight": 15.65536
+  },
+  {
+    "timestamp": "2025-11-10 12:47:20-08:00",
+    "vehicle_id": "TRUCK-017",
+    "material_level": 0.5,
+    "avg_weight": 15.49388
+  },
+  {
+    "timestamp": "2025-11-10 09:24:00-08:00",
+    "vehicle_id": "TRUCK-018",
+    "material_level": 0.5,
+    "avg_weight": 17.688679999999998
+  },
+  {
+    "timestamp": "2025-11-10 10:53:06-08:00",
+    "vehicle_id": "TRUCK-018",
+    "material_level": 0.5,
+    "avg_weight": 18.11644
+  },
+  {
+    "timestamp": "2025-11-10 11:07:27-08:00",
+    "vehicle_id": "TRUCK-018",
+    "material_level": 0.5,
+    "avg_weight": 17.79492
+  },
+  {
+    "timestamp": "2025-11-10 11:44:27-08:00",
+    "vehicle_id": "TRUCK-018",
+    "material_level": 0.25,
+    "avg_weight": 9.081599999999998
+  },
+  {
+    "timestamp": "2025-11-10 13:30:28-08:00",
+    "vehicle_id": "TRUCK-018",
+    "material_level": 0.5,
+    "avg_weight": 17.70056
+  },
+  {
+    "timestamp": "2025-11-10 08:50:29-08:00",
+    "vehicle_id": "TRUCK-019",
+    "material_level": 0.5,
+    "avg_weight": 16.60776
+  },
+  {
+    "timestamp": "2025-11-10 08:58:26-08:00",
+    "vehicle_id": "TRUCK-019",
+    "material_level": 0.75,
+    "avg_weight": 23.253709677419355
+  },
+  {
+    "timestamp": "2025-11-10 09:01:29-08:00",
+    "vehicle_id": "TRUCK-019",
+    "material_level": 0.5,
+    "avg_weight": 18.29103225806452
+  },
+  {
+    "timestamp": "2025-11-10 13:14:55-08:00",
+    "vehicle_id": "TRUCK-019",
+    "material_level": 0.5,
+    "avg_weight": 16.796640000000004
+  },
+  {
+    "timestamp": "2025-11-10 13:45:08-08:00",
+    "vehicle_id": "TRUCK-019",
+    "material_level": 0.75,
+    "avg_weight": 24.89188
+  },
+  {
+    "timestamp": "2025-11-10 08:38:51-08:00",
+    "vehicle_id": "TRUCK-020",
+    "material_level": 0.5,
+    "avg_weight": 15.22144
+  },
+  {
+    "timestamp": "2025-11-10 11:39:31-08:00",
+    "vehicle_id": "TRUCK-020",
+    "material_level": 0.75,
+    "avg_weight": 23.21844
+  },
+  {
+    "timestamp": "2025-11-10 12:24:07-08:00",
+    "vehicle_id": "TRUCK-020",
+    "material_level": 0.5,
+    "avg_weight": 15.35968
+  }
+]
